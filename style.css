@@ -1,0 +1,158 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+background:#006241;
+color:white;
+}
+
+.logo{
+font-size:24px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.menu-btn{
+display:none;
+font-size:24px;
+background:none;
+border:none;
+color:white;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:#f4f4f4;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero button{
+padding:10px 20px;
+background:#006241;
+color:white;
+border:none;
+}
+
+/* MENU */
+
+.menu{
+padding:40px;
+text-align:center;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+text-align:center;
+}
+
+.card img{
+width:200px;
+height:200px;
+object-fit:cover;
+}
+
+/* ABOUT */
+
+.about{
+padding:40px;
+text-align:center;
+background:#f9f9f9;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:40px;
+text-align:center;
+}
+
+.gallery img{
+width:200px;
+margin:10px;
+}
+
+/* ORDER */
+
+.order{
+padding:40px;
+text-align:center;
+background:#f9f9f9;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+width:300px;
+margin:auto;
+}
+
+input, select, textarea{
+padding:10px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:40px;
+text-align:center;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#006241;
+color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav{
+display:none;
+flex-direction:column;
+background:#006241;
+position:absolute;
+top:60px;
+right:0;
+width:200px;
+}
+
+nav a{
+display:block;
+padding:10px;
+}
+
+.menu-btn{
+display:block;
+}
+
+.products{
+flex-direction:column;
+align-items:center;
+}
+
+}
